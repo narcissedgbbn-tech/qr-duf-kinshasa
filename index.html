@@ -128,7 +128,6 @@
         icon.textContent = '✅';
         title.textContent = 'CARTE AUTHENTIQUE';
 
-        // Detection automatique WebP (UklGR) ou JPEG (/9j/)
         const mime = (data.p && data.p.startsWith('UklGR')) ? 'image/webp' : 'image/jpeg';
         const photoHtml = data.p 
           ? `<img class="agent-photo" src="data:${mime};base64,${data.p}" alt="Photo Agent">`
