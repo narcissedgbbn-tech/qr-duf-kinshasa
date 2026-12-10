@@ -1,4 +1,4 @@
-const CACHE_NAME = 'duf-verif-v7';
+const CACHE_NAME = 'duf-verif-v8';
 const ASSETS = [
   './',
   './index.html',
